@@ -73,6 +73,3 @@ print(obj.x)  # getterが呼ばれた -> 20
 ## 4. 参考リンク
 
 * [Python公式ドキュメント - property](https://docs.python.org/ja/3/library/functions.html#property)
-
-ここから「とりあえず」始めて、必要に応じて肉付け・調整していけますよ！
-```
